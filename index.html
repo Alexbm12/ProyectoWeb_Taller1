@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sitio web profesional para practicar HTML, CSS y Git">
+    <title>Mi Sitio Web Profesional</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">Mi Sitio</div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Bienvenido a Mi Sitio Web</h1>
+                <p class="hero-subtitle">Desarrollo web moderno con HTML, CSS y Git</p>
+                <a href="#contacto" class="btn btn-primary">Contáctame</a>
+            </div>
+        </section>
+
+        <section id="sobre-mi" class="about">
+            <div class="container">
+                <h2 class="section-title">Sobre Este Proyecto</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://via.placeholder.com/400x300" alt="Proyecto de desarrollo web">
+                    </div>
+                    <div class="about-text">
+                        <p>Este sitio web ha sido desarrollado como parte de un proyecto de aprendizaje enfocado en las tecnologías fundamentales del desarrollo web.</p>
+                        <p>Aquí practico HTML semántico, CSS moderno con diseño responsive, y control de versiones con Git.</p>
+                        <ul class="features-list">
+                            <li>✓ Diseño responsive y moderno</li>
+                            <li>✓ Código semántico y accesible</li>
+                            <li>✓ Optimizado para rendimiento</li>
+                            <li>✓ Control de versiones con Git</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contáctame</h2>
+                <p class="section-description">¿Tienes alguna pregunta? Envíame un mensaje</p>
+                
+                <form id="miFormulario" class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input 
+                            type="text" 
+                            id="nombre" 
+                            name="nombre" 
+                            placeholder="Tu nombre"
+                            required
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo electrónico</label>
+                        <input 
+                            type="email" 
+                            id="correo" 
+                            name="correo" 
+                            placeholder="tu@email.com"
+                            required
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea 
+                            id="mensaje" 
+                            name="mensaje" 
+                            rows="5" 
+                            placeholder="Escribe tu mensaje aquí..."
+                            required
+                            aria-required="true"></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary" onclick="alert('¡Formulario enviado exitosamente!')">
+                            Enviar Mensaje
+                        </button>
+                        <button type="button" class="btn btn-secondary" onclick="document.getElementById('miFormulario').reset()">
+                            Limpiar
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Mi Sitio Web. Todos los derechos reservados.</p>
+            <p class="footer-subtitle">Desarrollado con HTML, CSS y Git</p>
+        </div>
+    </footer>
+</body>
+</html>
